@@ -1,0 +1,6 @@
+{
+  "name": "VibeCheck – Your Day, Decoded",
+  "description": "An experimental neo-brutalist, Y2K, and zine-inspired landing page and city search interface that turns the daily forecast into an expressive digital zine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
